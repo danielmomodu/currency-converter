@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(streamlit *)",
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "Bash(python -m pytest --version)",
+      "Bash(python -m streamlit --version)",
+      "Bash(python *)",
+      "Bash(curl -s http://localhost:8501/)",
+      "Bash(curl *)",
+      "Bash(python3 *)",
+      "Bash(git init *)"
+    ]
+  }
+}
